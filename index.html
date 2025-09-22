@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shop Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body> 
+  <header class="topbar">
+    <div class="brand">Admin Page</div>
+    <nav class="nav">
+      <a class="nav-link active" href="index.html">Dashboard</a>
+      <a class="nav-link" href="products.html">Products</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Top 4 small centered boxes -->
+    <section class="cards-grid cards-grid-4 centered">
+      <div class="card stat">
+        <div class="stat-title">Total Products</div>
+        <div class="stat-value" id="totalProducts">0</div>
+      </div>
+      <div class="card stat">
+        <div class="stat-title">Total Stock</div>
+        <div class="stat-value" id="totalStock">0</div>
+      </div>
+      <div class="card stat">
+        <div class="stat-title">Orders Today</div>
+        <div class="stat-value" id="ordersToday">0</div>
+      </div>
+      <div class="card stat">
+        <div class="stat-title">Stock Value</div>
+        <div class="stat-value" id="stockValue">₦0</div>
+      </div>
+    </section>
+
+    <!-- Bottom 2 small centered boxes -->
+    <section class="cards-grid cards-grid-2 centered">
+      <div class="card list">
+        <div class="list-title">Out of Stock</div>
+        <ul id="outOfStock" class="list-body"></ul>
+      </div>
+      <div class="card list">
+        <div class="list-title">Low Stock (≤ 5)</div>
+        <ul id="lowStock" class="list-body"></ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

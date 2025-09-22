@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Staff Page</title>
+  <link rel="stylesheet" href="staff.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      👤 Staff
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Toolbar above table -->
+    <div class="toolbar">
+      <input id="searchInput" class="input" type="text" placeholder="Search products..."/>
+      <select id="categoryFilter" class="select"></select>
+    </div>
+
+    <!-- Table -->
+    <div class="table-wrap">
+      <table class="table" id="productTable">
+        <thead>
+          <tr>
+            <th class="th">Name</th>
+            <th class="th">Category</th>
+            <th class="th">Price (₦)</th>
+            <th class="th">Stock</th>
+            <th class="th">Action</th>
+          </tr>
+        </thead>
+        <tbody id="productTbody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <!-- Edit Stock Modal -->
+  <div class="modal" id="editModal" aria-hidden="true">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Edit Stock</h3>
+        <button class="icon-btn" data-close>&times;</button>
+      </div>
+
+      <div class="form">
+        <label class="label">Stock</label>
+        <input id="editStock" class="input" type="number" min="0"/>
+
+        <div class="row end">
+          <button id="saveEdit" class="btn btn-primary">Save</button>
+          <button class="btn btn-outline" data-close>Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="staff.js"></script>
+</body>
+</html>
